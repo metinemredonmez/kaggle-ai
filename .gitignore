@@ -1,0 +1,13 @@
+# Çalıştırma çıktıları (Kaggle'da /kaggle/working/, yerelde outputs/)
+outputs/
+executed*.ipynb
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+
+# Sırlar asla commit edilmez (KEY-02)
+kaggle.json
+.kaggle/
+.env
+.env.*

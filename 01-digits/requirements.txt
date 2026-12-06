@@ -1,0 +1,10 @@
+numpy
+scikit-learn>=1.8
+joblib
+
+# Defteri yerelde komut satırından çalıştırmak için
+nbconvert
+ipykernel
+
+# İsteğe bağlı: JAX yolu (Kaggle GPU/TPU ya da yerel jax-cpu testi)
+# jax
