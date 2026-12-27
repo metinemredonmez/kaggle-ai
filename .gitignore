@@ -11,3 +11,4 @@ kaggle.json
 .kaggle/
 .env
 .env.*
+!.env.example
