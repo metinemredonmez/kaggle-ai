@@ -17,6 +17,26 @@ Her proje tek bir Kaggle defteri, net bir veri sözleşmesi ve çalıştırılab
 
 Ayrıntılar: [01-digits/README.md](01-digits/README.md).
 
+## Kurulum (GitHub'dan çekip yerelde çalıştırma)
+
+Gerekenler: [`gh`](https://cli.github.com) ve [`uv`](https://docs.astral.sh/uv/). `.env`, API anahtarı ya da veri
+indirme gerekmez ([`.env.example`](.env.example) yalnızca isteğe bağlı ayarı gösterir).
+
+```bash
+gh repo clone metinemredonmez/kaggle-ai
+```
+
+```bash
+cd kaggle-ai/01-digits
+```
+
+```bash
+uv run --no-project --python 3.13 --with scikit-learn --with nbconvert --with ipykernel jupyter nbconvert --to notebook --execute kaggle_digits.ipynb --output executed.ipynb
+```
+
+Komut hatasız biterse kabul kontrolleri geçmiştir; `outputs/cpu/metrics.json` içinde lojistik regresyon için
+344/360 görünür. `uv` olmadan kurulum ve JAX testi: [01-digits/README.md](01-digits/README.md).
+
 ## Belgeler
 
 - [Kaggle + Claude proje rehberi (PDF)](Kaggle-Claude-AI-Proje-Rehberi.pdf): donanım seçimi, örnek proje,
